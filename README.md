@@ -6,7 +6,7 @@ Build a premium, modern, animated web application called “EcoTrack AI”.
  
 
 
-PROJECT: 
+PROJECT:  
 
 EcoTrack AI is an AI-powered campus carbon intelligence platform. It helps students and faculty measure their estimated carbon footprint using real user-provided activity data, analyze major emission sources, receive personalized AI sustainability recommendations, set reduction goals, and track progress.
 
